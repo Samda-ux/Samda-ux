@@ -4,4 +4,4 @@ My name is Shazaib and I am currently pursuing a Bachelor of Science in Computer
 - 📫 How to reach me: LinkedIn Connect or Email
 - Thank you for checking my portfolio out.
 -->
-![CODEPATH CERTIFICATION](https://certificates.codepath.org/78e36581-8465-4d64-ba17-68fd2866f096.pdf)
+![CODEPATH CERTIFICATION]([https://certificates.codepath.org/78e36581-8465-4d64-ba17-68fd2866f096.pdf])
